@@ -11,7 +11,7 @@ João Euler|xxx|caang.2021119iinf16@aluno.ifpi.edu.br|@JoaoEulerINFO|
 Francisco Murilo|xxx|caang.2021119iinf04@aluno.ifpi.edu.br|xxx|
 Diego Sousa|xxx|caang.2021119iinf06@aluno.ifpi.edu.br|@Diego-INFOR02|
 Caique Nascimento|xxx|caang.2021119iinf04@aluno.ifpi.edu.br|@CaiqueNascimentoDosSantos|
-Victor Vinicius|xxx|caang.2021119iinf04@aluno.ifpi.edu.br|xxx|
+Victor Vinicius|xxx|caang.2021119iinf35@aluno.ifpi.edu.br|xxx|
 José Eduardo| xxx|caang.2021119iinf18@aluno.ifpi.edu.br|@JoseEduardo-info-2|
 
 # Recursos do Produto 
