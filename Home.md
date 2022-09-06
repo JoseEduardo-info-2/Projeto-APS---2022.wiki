@@ -18,7 +18,7 @@ José Eduardo| Visão geral do produto|caang.2021119iinf18@aluno.ifpi.edu.br|@Jo
 |Identificador| História| Pontuação|
 |-------------|---------|----------|
 |Professor| Eu como professor gostaria que a pontuação do software "X" faça a automatização em relação ao google sala de aula|0|
-|Professor| Eu gostaria de ver o ranking das pontuações|0|
+|Professor/Aluno| Eu gostaria de ver o ranking das pontuações|0|
  
 
 
