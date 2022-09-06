@@ -19,6 +19,10 @@ José Eduardo| Visão geral do produto|caang.2021119iinf18@aluno.ifpi.edu.br|@Jo
 |-------------|---------|----------|
 |Professor| Eu como professor gostaria que a pontuação do software "X" faça a automatização em relação ao google sala de aula|0|
 |Professor/Aluno| Eu gostaria de ver o ranking das pontuações|0|
+|Aluno| Eu como aluno gostaria de ver minha posição no ranking em relação as outros alunos|0|
+|Aluno| Eu como aluno gostaria de ter acesso ao histórico de atividades|0|
+|Professor| Eu como professor gostaria de comentar as atividades feitas pelos alunos|0|
+| Aluno| Eu como aluno gostaria de ver as atividades pendentes|0|  
  
 
 
