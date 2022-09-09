@@ -4,6 +4,20 @@ Welcome to the ProjetoAPS-2022 wiki!
 # Projeto De APS(Análise e Projeto de Sistemas)
 O Projeto é running exemple da disciplina de Análise e Projeto de Sistemas.
 
+
+# 4 - Visão Geral do Produto
+## 4.1 - Perspectiva do Produto 
+O sistema irá oferecer uma forma mais automatizada de verificar o controle de alunos que mostra maior desempenho nos estudos, o sistema irá utilizar uma plataforma. A plataforma vai identificar os alunos através de um login, com isso os alunos serão classificados em um ranking, dessa forma os professores poderão ver o desempenho de cada  aluno em suas respectivas matérias, onde o professor terá acesso ao histórico de atividade de cada aluno, comentar as atividades feitas pelos alunos, dá uma certa pontuação para aquele aluno, etc. Ao perfil do estudante, os professores terão acesso a: Nome do aluno, Quantidade de atividades feitas pelo aluno, pontuação do aluno, ver o ranking de alunos etc. 
+
+## 4.2 - Resumo de Capacidades 
+| benefício para o cliente| Recurso de Suporte|
+|-------------------------|-------------------|
+|xxxxxxxxxx|xxxxxxxxxx|
+|xxxxxxxxxx|xxxxxxxxxx|
+|xxxxxxxxxx|xxxxxxxxxx|
+|xxxxxxxxxx|xxxxxxxxxx|
+|xxxxxxxxxx|xxxxxxxxxx|
+****
 # Equipe 
 | Nome | Responsabilidade | E-mail | GitHub|
 -------|------------------|--------|--------|
