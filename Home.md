@@ -32,6 +32,18 @@ O sistema irá oferecer uma forma mais automatizada de verificar o controle de a
 |xxxxxxxxxx|xxxxxxxxxx|
 |xxxxxxxxxx|xxxxxxxxxx|
 |xxxxxxxxxx|xxxxxxxxxx|
+
+# 5.Recursos do Produto
+## 5.1 Mater o aluno e Professor
+O sistema vai manter o cadastro dos alunos e Professores.
+## 5.2 Controlar as notas dos alunos
+Controlar as notas dos alunos de forma mais interativa e organizar, dos semestres e bimestres.
+## 5.3 Notificar os responsáveis
+Notificar os responsáveis quando o aluno deixa de fazer as atividades ou quando esquecerem.
+## 5.4 Armazenar notas
+As notas de cada aluno será armazenada num rank
+## 5.5 Consulta aluno
+Os responsáveis terão acesso ao rank escola das notas dos alunos, que fornecerá ao responsável a quantidade de atividades não feitas e feitas pelo aluno.
 ****
 # Equipe 
 | Nome | Responsabilidade | E-mail | GitHub|
