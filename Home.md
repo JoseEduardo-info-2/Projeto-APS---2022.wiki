@@ -64,6 +64,10 @@ José Eduardo| Visão geral do produto|caang.2021119iinf18@aluno.ifpi.edu.br|@Jo
 |Aluno| Eu como aluno gostaria de ter acesso ao histórico de atividades|0|
 | Aluno| Eu como aluno gostaria de ver as atividades pendentes|0|  
 |Professor| Eu como professor gostaria de modificar os pontos dos alunos|0|
+
+# Diagrama de classes 
+![imagem_2022-09-13_163720774](https://user-images.githubusercontent.com/112479935/189993749-60ee44b0-2bee-4f8c-ab7c-9c44dfb661bf.png)
+
  
 
 
