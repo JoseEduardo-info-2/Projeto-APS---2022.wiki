@@ -12,17 +12,29 @@ O software deve obter as notas fornecidas por uma plataforma onde elas serão
 armazenadas como em um boletim, por exemplo, e por meio de médias, definir os alunos
 no ranking.
 
-# 2. Visão de casos de uso
-![imagem_2022-09-13_171256909](https://user-images.githubusercontent.com/112479935/190000053-09ba935e-bb4e-4de1-8882-8e09b67ece78.png)
-
-
 ## 1.3 Visão Geral
 Esse documento descreve os detalhes sobre as características do software “*nome a ser
 definido*” a ser desenvolvido, especificando os motivos para a criação dessa solução.
 Trazendo em detalhes informações como a motivação para criar a solução, partes
 interessadas descritas, requisitos do produto, restrições, recursos, entre outros.
 
+# 2. Visão de casos de uso
+![imagem_2022-09-13_171256909](https://user-images.githubusercontent.com/112479935/190000053-09ba935e-bb4e-4de1-8882-8e09b67ece78.png)
 
+# 2 Posição
+## 2.1 Instrução do problema
+| A conquista de pontos dos alunos | 
+Afetando | Alunos e Professores
+Impactando | Desempenho dos Alunos pois o único incentivo é a pressão das notas, sem competitividade
+Solução | Um sistema de pontos (acima de 10) que possui um Rank assim os alunos sentirão um senso de conquista maior ao fazer uma tarefa
+
+
+## 2.2 Instrução de posição do produto
+|Para|
+Que | automatizar os pontos
+O (s)| Escola
+Diferente do| Método tradicional com apenas 10 pontos
+Produto| algo para aumentar a flexibilidade das notas
 
 # 4 - Visão Geral do Produto
 ## 4.1 - Perspectiva do Produto 
