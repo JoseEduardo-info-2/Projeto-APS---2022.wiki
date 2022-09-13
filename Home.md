@@ -66,6 +66,9 @@ José Eduardo| Visão geral do produto|caang.2021119iinf18@aluno.ifpi.edu.br|@Jo
 |Aluno| Eu como aluno gostaria de ver minha posição no ranking em relação as outros alunos|0|
 |Aluno| Eu como aluno gostaria de ter acesso ao histórico de atividades|0|
 |Professor| Eu como professor gostaria de modificar os pontos dos alunos|0|
+|Aluno| Eu como aluno gostaria de ver o ranking de cada disciplina|0|
+|Professor| Eu como professor gostaria de ver os pontos conquistados pelos alunos|0|
+
 
 
 
