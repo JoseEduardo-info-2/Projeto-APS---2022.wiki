@@ -49,16 +49,16 @@ Os responsáveis terão acesso ao rank escola das notas dos alunos, que fornecer
 | Nome | Responsabilidade | E-mail | GitHub|
 -------|------------------|--------|--------|
 João Euler| Descrições da parte interessada e do usuário|caang.2021119iinf16@aluno.ifpi.edu.br|@JoaoEulerINFO|
-Francisco Murilo| Posição|caang.2021119iinf08@aluno.ifpi.edu.br|@MuriloLopesINFO|
+Francisco Murilo| Introdução e posição|caang.2021119iinf08@aluno.ifpi.edu.br|@MuriloLopesINFO|
 Diego Sousa| Descrições da parte interessada e do usuário|caang.2021119iinf06@aluno.ifpi.edu.br|@Diego-INFOR02|
 Caique Nascimento| Recursos do produto|caang.2021119iinf04@aluno.ifpi.edu.br|@CaiqueNascimentoDosSantos|
-Victor Vinicius| Introdução|caang.2021119iinf35@aluno.ifpi.edu.br|@VitorInfo2|
+Victor Vinicius| Introdução e posição|caang.2021119iinf35@aluno.ifpi.edu.br|@VitorInfo2|
 José Eduardo| Visão geral do produto|caang.2021119iinf18@aluno.ifpi.edu.br|@JoseEduardo-info-2|
 
 # Histórias de Usuário
 |Identificador| História| Pontuação|
 |-------------|---------|----------|
-|Professor| Eu como professor gostaria que a pontuação do software "X" faça a automatização em relação ao google sala de aula|0|
+|Professor| Eu como professor gostaria de cadastrar as notas dos alunos|0|
 |Professor/Aluno| Eu gostaria de ver o ranking das pontuações|0|
 |Aluno| Eu como aluno gostaria de ver minha posição no ranking em relação as outros alunos|0|
 |Aluno| Eu como aluno gostaria de ter acesso ao histórico de atividades|0|
