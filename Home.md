@@ -49,10 +49,10 @@ Os responsáveis terão acesso ao rank escola das notas dos alunos, que fornecer
 | Nome | Responsabilidade | E-mail | GitHub|
 -------|------------------|--------|--------|
 João Euler| Descrições da parte interessada e do usuário|caang.2021119iinf16@aluno.ifpi.edu.br|@JoaoEulerINFO|
-Francisco Murilo| Introdução e posição|caang.2021119iinf08@aluno.ifpi.edu.br|@MuriloLopesINFO|
+Francisco Murilo| Posição|caang.2021119iinf08@aluno.ifpi.edu.br|@MuriloLopesINFO|
 Diego Sousa| Descrições da parte interessada e do usuário|caang.2021119iinf06@aluno.ifpi.edu.br|@Diego-INFOR02|
 Caique Nascimento| Recursos do produto|caang.2021119iinf04@aluno.ifpi.edu.br|@CaiqueNascimentoDosSantos|
-Victor Vinicius| Introdução e posição|caang.2021119iinf35@aluno.ifpi.edu.br|@VitorInfo2|
+Victor Vinicius| Introdução|caang.2021119iinf35@aluno.ifpi.edu.br|@VitorInfo2|
 José Eduardo| Visão geral do produto|caang.2021119iinf18@aluno.ifpi.edu.br|@JoseEduardo-info-2|
 
 # Histórias de Usuário
