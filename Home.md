@@ -1,8 +1,23 @@
-# Home 
-Welcome to the ProjetoAPS-2022 wiki!
+# 1 -Introdução
+## 1.1 Propósito
+Este documento tem como objetivo definir e organizar as caracteristicas sobre o
+desenvolvimento do sistema de rankeamento dos alunos por meio das notas.
 
-# Projeto De APS(Análise e Projeto de Sistemas)
-O Projeto é running exemple da disciplina de Análise e Projeto de Sistemas.
+## 1.2 Escopo
+Esse projeto tem como finalidade criar um sistema que forneça informações dos alunos
+com maior desempenho nos estudos por meio de rankeamento em cada disciplina.
+Esse projeto visa propor um maior incentivo aos alunos para tirar notas maiores e
+consequentemente ter um melhor desempenho escolar.
+O software deve obter as notas fornecidas por uma plataforma onde elas serão
+armazenadas como em um boletim, por exemplo, e por meio de médias, definir os alunos
+no ranking.
+
+## 1.3 Visão Geral
+Esse documento descreve os detalhes sobre as características do software “*nome a ser
+definido*” a ser desenvolvido, especificando os motivos para a criação dessa solução.
+Trazendo em detalhes informações como a motivação para criar a solução, partes
+interessadas descritas, requisitos do produto, restrições, recursos, entre outros.
+
 
 
 # 4 - Visão Geral do Produto
