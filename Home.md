@@ -13,7 +13,8 @@ armazenadas como em um boletim, por exemplo, e por meio de médias, definir os a
 no ranking.
 
 # 2. Visão de casos de uso
-![imagem_2022-09-13_163720774](https://user-images.githubusercontent.com/112479935/189993749-60ee44b0-2bee-4f8c-ab7c-9c44dfb661bf.png)
+![imagem_2022-09-13_171256909](https://user-images.githubusercontent.com/112479935/190000053-09ba935e-bb4e-4de1-8882-8e09b67ece78.png)
+
 
 ## 1.3 Visão Geral
 Esse documento descreve os detalhes sobre as características do software “*nome a ser
