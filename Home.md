@@ -12,6 +12,9 @@ O software deve obter as notas fornecidas por uma plataforma onde elas serão
 armazenadas como em um boletim, por exemplo, e por meio de médias, definir os alunos
 no ranking.
 
+# 2. Visão de casos de uso
+![imagem_2022-09-13_163720774](https://user-images.githubusercontent.com/112479935/189993749-60ee44b0-2bee-4f8c-ab7c-9c44dfb661bf.png)
+
 ## 1.3 Visão Geral
 Esse documento descreve os detalhes sobre as características do software “*nome a ser
 definido*” a ser desenvolvido, especificando os motivos para a criação dessa solução.
@@ -65,8 +68,6 @@ José Eduardo| Visão geral do produto|caang.2021119iinf18@aluno.ifpi.edu.br|@Jo
 | Aluno| Eu como aluno gostaria de ver as atividades pendentes|0|  
 |Professor| Eu como professor gostaria de modificar os pontos dos alunos|0|
 
-# Diagrama de classes 
-![imagem_2022-09-13_163720774](https://user-images.githubusercontent.com/112479935/189993749-60ee44b0-2bee-4f8c-ab7c-9c44dfb661bf.png)
 
  
 
