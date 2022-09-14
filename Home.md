@@ -50,16 +50,16 @@ O sistema irá oferecer uma forma mais automatizada de verificar o controle de a
 |xxxxxxxxxx|xxxxxxxxxx|
 
 # 5.Recursos do Produto
-## 5.1 Mater o aluno e Professor
-O sistema vai manter o cadastro dos alunos e Professores.
-## 5.2 Controlar as notas dos alunos
-Controlar as notas dos alunos de forma mais interativa e organizar, dos semestres e bimestres.
-## 5.3 Notificar os responsáveis
-Notificar os responsáveis quando o aluno deixa de fazer as atividades ou quando esquecerem.
-## 5.4 Armazenar notas
-As notas de cada aluno será armazenada num rank
-## 5.5 Consulta aluno
-Os responsáveis terão acesso ao rank escola das notas dos alunos, que fornecerá ao responsável a quantidade de atividades não feitas e feitas pelo aluno.
+## 5.1 Controla os pontos dos alunos
+O aluno poderá acompanhar de forma rápida e interativa os pontos conquistado nas atividades.
+## 5.2 Cadastrar Pontos
+Os pontos conquistado pelos alunos ficaram num rank de cada disciplina.
+## 5.3 Notificação Rápida
+Os alunos receberam notificação de atividades postada e atividades pendentes, com os pontos que conquistaram se fizerem.
+## 5.4 Level UP
+Quanto mais pontos você conquista nas atividades mais o seu Level subirá.
+## 5.5 loob de Estudos
+O professor poderá colocar links sobre determinados assuntos num loob das disciplinas separadas, onde os alunos poderam acessar para ajudar nas atividades postadas.
 ****
 # Equipe 
 | Nome | Responsabilidade | E-mail | GitHub|
