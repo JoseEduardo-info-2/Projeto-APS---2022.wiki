@@ -70,7 +70,7 @@ Diego Sousa| Descrições da parte interessada e do usuário|caang.2021119iinf06
 Caique Nascimento| Recursos do produto|caang.2021119iinf04@aluno.ifpi.edu.br|@CaiqueNascimentoDosSantos|
 Victor Vinicius| Introdução e posição|caang.2021119iinf35@aluno.ifpi.edu.br|@VitorInfo2|
 José Eduardo| Visão geral do produto|caang.2021119iinf18@aluno.ifpi.edu.br|@JoseEduardo-info-2|
-
+****
 # Histórias de Usuário
 |Identificador| História| Pontuação|
 |-------------|---------|----------|
