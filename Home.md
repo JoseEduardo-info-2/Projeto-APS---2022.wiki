@@ -36,6 +36,29 @@ O (s)| Escola
 Diferente do| Método tradicional com apenas 10 pontos
 Produto| algo para aumentar a flexibilidade das notas
 
+# 3- Descrição da parte interessada e do usuário
+## 3.1 Resumo da parte interessada
+|Nome|Descrição|Responsabilidade|
+|---|----------|----------------|
+|João Euler, Francisco Murilo, Diego Sousa, Caique Nascimento, Victor Vinicius e José Eduardo|Estudantes do Instituto Federal do Piauí campos Angical  da disciplina de APS| Planejamento do desenvolvimento do software|
+|João Euler, Francisco Murilo, Diego Sousa, Caique Nascimento, Victor Vinicius e José Eduardo|Estudantes do Instituto Federal do Piauí campos Angical  da disciplina de APS| Gerir o desenvolvimento do produto o problema e apontando caminhos e soluções.
+
+## 3.2 Resumo do usuário
+|Nome| Descrição|
+|-----|---------|
+|Aluno| Utilizará o software para ver sua pontuação no ranking|
+|Professor| Serão responsáveis em colocar as pontuações de cada aluno e acompanhamento seu desenvolvimento na disciplina|
+
+## 3.3 Ambiente de usuário
+O software será usado como aplicativo que pode ser usado em todos os sistemas operacionais, tendo seu uso otimizado para androide por ser um sistema operacional mais utilizado.
+
+
+
+
+
+
+
+
 # 4 - Visão Geral do Produto
 ## 4.1 - Perspectiva do Produto 
 O sistema irá oferecer uma forma mais automatizada de verificar o controle de alunos que mostra maior desempenho nos estudos, o sistema irá utilizar uma plataforma. A plataforma vai identificar os alunos através de um login, com isso os alunos serão classificados em um ranking, dessa forma os professores poderão ver o desempenho de cada  aluno em suas respectivas matérias, onde o professor terá acesso ao histórico de atividade de cada aluno, comentar as atividades feitas pelos alunos, dá uma certa pontuação para aquele aluno, etc. Ao perfil do estudante, os professores terão acesso a: Nome do aluno, Quantidade de atividades feitas pelo aluno, pontuação do aluno, ver o ranking de alunos etc. 
