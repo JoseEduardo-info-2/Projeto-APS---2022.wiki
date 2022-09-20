@@ -52,10 +52,16 @@ Produto| algo para aumentar a flexibilidade das notas
 ## 3.3 Ambiente de usuário
 O software será usado como aplicativo que pode ser usado em todos os sistemas operacionais, tendo seu uso otimizado para androide por ser um sistema operacional mais utilizado.
 
-
-
-
-
+## 3.4 Perfis dos usuários
+|||
+|-----|--------|
+|Representante| Mike Christian Sousa Araújo|
+|Descrição| Representante do curso de APS que busca uma forma eficiente de gerir a vida acadêmica dos alunos da instituição e manter os responsáveis informados|
+|Tipo| Professor de APS|
+|Responsabilidade| Fornecer as informações do desenvolvimento dos alunos matriculados na instituição|
+|Critérios de Sucesso| Gerir e informar os responsáveis sobre como anda o desenvolvimento acadêmico do aluno|
+|Envolvimento| Alto|
+|Comentário/Problema| xxxxxx|
 
 
 
