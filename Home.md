@@ -119,6 +119,19 @@ José Eduardo| Visão geral do produto|caang.2021119iinf18@aluno.ifpi.edu.br|@Jo
 |Professor| O professor poderá alterar a pontuação de cada aluno|
 |Professor| O professor poderá comentar a atividade feita por cada aluno|
 
+## Descrições de casos de uso 
+|Casos de uso| Descrição|
+|------------|----------|
+|UC01 - Cadastrar os pontos dos alunos| adicionar uma pontuação na atividade|
+|UC02 - Comentar a pontuação de cada aluno| adicionar uma mensagem na atividade do aluno|
+|UC03 - Modificar os pontos dos alunos| Alterar a pontuação da atividade do aluno|
+|UC04 - Fazer login| Acessar uma funcionalidade do sistema|
+|UC05 - Verificar login| Fazer uma busca para verificar a inscrição de um determinado aluno|
+|UC06 - Ver posição no ranking por disciplina| Mostra a posição e a pontuação do aluno na disciplina|
+|UC07 - Ver o total de pontos conquistados em cada disciplina| Mostra a pontuação máxima atingida pelo aluno na disciplina|
+|UC08 - Acessar o histórico de atividade| Mostra todas as atividades que o aluno fez e as que o aluno não fez|
+
+
 
 
 
