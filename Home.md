@@ -111,6 +111,14 @@ José Eduardo| Visão geral do produto|caang.2021119iinf18@aluno.ifpi.edu.br|@Jo
 |Aluno| Eu como aluno gostaria de ver o ranking de cada disciplina|0|
 |Professor/Aluno| Eu como professor/aluno gostaria de ver os pontos conquistados pelos alunos|0|
 
+## Atores de casos de usos 
+|Ator| Descrição|
+|----|---------|
+|Aluno| O aluno poderá consultar seus dados e suas pontuações|
+|Aluno| O aluno poderá ver a sua posição no ranking em relação aos outros alunos em uma certa disciplina|
+|Professor| O professor poderá alterar a pontuação de cada aluno|
+|Professor| O professor poderá comentar a atividade feita por cada aluno|
+
 
 
 
