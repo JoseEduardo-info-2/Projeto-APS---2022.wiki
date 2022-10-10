@@ -19,7 +19,7 @@ Trazendo em detalhes informações como a motivação para criar a solução, pa
 interessadas descritas, requisitos do produto, restrições, recursos, entre outros.
 
 # 2. Visão de casos de uso
-![imagem_2022-09-13_171256909](https://user-images.githubusercontent.com/112479935/190000053-09ba935e-bb4e-4de1-8882-8e09b67ece78.png)
+
 
 # 2 Posição
 ## 2.1 Instrução do problema
