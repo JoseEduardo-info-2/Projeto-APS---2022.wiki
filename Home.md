@@ -19,6 +19,7 @@ Trazendo em detalhes informações como a motivação para criar a solução, pa
 interessadas descritas, requisitos do produto, restrições, recursos, entre outros.
 
 # 2. Visão de casos de uso
+![WhatsApp Image 2022-10-10 at 09 24 04](https://user-images.githubusercontent.com/112479935/194866117-24da2795-5481-4a31-8c22-f76a1179df5d.jpeg)
 
 
 # 2 Posição
