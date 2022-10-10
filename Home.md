@@ -73,9 +73,8 @@ O sistema irá oferecer uma forma mais automatizada de verificar o controle de a
 ## 4.2 - Resumo de Capacidades 
 | benefício para o cliente| Recurso de Suporte|
 |-------------------------|-------------------|
-|xxxxxxxxxx|xxxxxxxxxx|
-|xxxxxxxxxx|xxxxxxxxxx|
-|xxxxxxxxxx|xxxxxxxxxx|
+|Possuir um controle do desempenho do aluno|xxxxxxxxxx|
+|Obter a lista de alunos que realmente estão desempenhados |xxxxxxxxxx|
 |xxxxxxxxxx|xxxxxxxxxx|
 |xxxxxxxxxx|xxxxxxxxxx|
 
