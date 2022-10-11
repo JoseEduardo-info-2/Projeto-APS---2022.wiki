@@ -64,6 +64,21 @@ O software será usado como aplicativo que pode ser usado em todos os sistemas o
 |Envolvimento| Alto|
 |Comentário/Problema| xxxxxx|
 
+## 3.4.2 Alunos 
+|Representante| Alunos|
+|-----|--------|
+|Descrição| Estudante matriculado regulamente no curso de APS|
+|Tipo| Alunos do curso de APS|
+|Responsabilidade| Utilizar os pontos dos alunos para que o aluno possa ver seu rendimento escolar|
+|Critérios de sucesso| Manter o sistema de pontuação dos alunos funcionando sem maiores dificuldades|
+|Envolvimento| Baixo|
+|Comentário\Problema| - |
+
+## 3.5 Principais necessidades da parte interessada do usuário
+|Necessidade| Prioridade | Interesses | Solução Atual | Solução Proposta |
+|-----|------|----------|--------|--------|
+|Gerir o desenvolvimento acadêmico dos alunos | Alta | Informar como anda o desenvolvimento dos alunos em cada uma das disciplinas. | Método manual e eficiente utilizando também o aplicativo Google Sala de Aula total professores e alunos. | Exercer um gerenciamento mais eficiente do desenvolvimento acadêmico dos alunos com o auxilio de um software. |
+|Notificar os alunos| Alta | Informar os alunos sempre que suas pontuações forem colocadas, atualizadas ou quando o professor fizer um comentário para o aluno | Os alunos podem receber um e-mail sobre sua pontuação, e possuem uma forma de acessar o histórico de pontuação | Os professores receberão um e-mail sobre os alunos que estão com as pontuações mais baixas feitas naquela atividade |
 
 
 # 4 - Visão Geral do Produto
