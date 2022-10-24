@@ -145,22 +145,5 @@ José Eduardo| Visão geral do produto|caang.2021119iinf18@aluno.ifpi.edu.br|@Jo
 |UC08 - Acessar o histórico de atividade| Mostra todas as atividades que o aluno fez e as que o aluno não fez|
 
 # Diagrama de classes
-![Diagrama sem nome drawio (1)](https://user-images.githubusercontent.com/112479935/194867559-22d26d91-8ade-4e1b-a9da-3fe9193706ab.png)
-
-
-
-
-
-
-
-
- 
-
-
-
-
-
-
-
-
+![Cópia do diagrama de classe APS drawio](https://user-images.githubusercontent.com/112479900/197601961-5a7182db-c249-42d3-b2e5-817b42bd196f.png)
 
